@@ -1369,33 +1369,34 @@ html,body{background:radial-gradient(ellipse at 18% 16%,rgba(22,190,173,.27),tra
 body::before{background:transparent!important;pointer-events:none!important;}
 header, .site-header, .topbar{background-color:rgba(4,54,75,.78)!important;}
 
-/* Botão WhatsApp centralizado abaixo da linha do container */
-.footer-contact {
-    position: relative !important;
-    display: block !important;
-    margin-bottom: 84px !important; /* Abre espaço abaixo do container para o botão não encostar no rodapé */
-}
+/* ===== Ajustes Finais BELM Turismo ===== */
 
-.footer-whatsapp {
-    position: absolute !important;
-    top: calc(100% + 22px) !important; /* Posiciona 22px abaixo da linha inferior da caixa */
-    left: 50% !important;
-    transform: translateX(-50%) !important; /* Centraliza exatamente no meio */
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    white-space: nowrap !important;
-    width: max-content !important;
-}
-
-/* Remove completamente o botão de tema Claro/Escuro */
+/* 1. Esconde o botão Claro/Escuro */
 button:has(.theme-icon),
 .theme-toggle,
 #theme-toggle,
 [data-theme-toggle] {
     display: none !important;
     visibility: hidden !important;
-    pointer-events: none !important;
+}
+
+/* 2. Centraliza o botão WhatsApp abaixo da linha do container */
+.footer-contact {
+    position: relative !important;
+    display: block !important;
+    margin-bottom: 84px !important;
+}
+
+.footer-whatsapp {
+    position: absolute !important;
+    top: calc(100% + 22px) !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    width: max-content !important;
 }
 
 
