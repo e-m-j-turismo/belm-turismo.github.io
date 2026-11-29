@@ -1388,3 +1388,14 @@ header, .site-header, .topbar{background-color:rgba(4,54,75,.78)!important;}
     width: max-content !important;
 }
 
+/* Remove completamente o botão de tema Claro/Escuro */
+button:has(.theme-icon),
+.theme-toggle,
+#theme-toggle,
+[data-theme-toggle] {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+
