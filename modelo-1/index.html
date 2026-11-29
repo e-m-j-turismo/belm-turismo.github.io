@@ -3,7 +3,7 @@
   Helix Drift Template
   https://templatemo.com/tm-630-helix-drift
 -->
-<html lang="pt-BR">
+<html lang="pt-BR" class="dark" data-theme="dark">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -237,7 +237,9 @@
         <div class="transport"
              id="transport"
              role="group"
-             aria-label="Apresentacao automatica">
+             aria-label="Apresentacao automatica"
+             hidden
+             style="display: none !important;">
             <button class="tp-btn playing"
                     id="tpBtn"
                     aria-pressed="true"
@@ -260,7 +262,7 @@
             </button>
             <span class="tp-stack">
                 <span class="tp-dur">
-                    <button class="tp-step" id="tpMinus" aria-label="Intervalo menor">&minus;</button>
+                    <button class="tp-step" id="tpMinus" aria-label="Intervalo menor">−</button>
                     <span class="tp-val" id="tpVal" aria-live="polite">2s</span>
                     <button class="tp-step" id="tpPlus" aria-label="Intervalo maior">+</button>
                 </span>
