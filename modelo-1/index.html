@@ -320,5 +320,36 @@
         </section>
 <script src="templatemo-630-helix-script.js"></script>
     <a href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:99999;background:linear-gradient(120deg,#087cc5,#00a777);color:#fff;padding:12px 16px;border-radius:28px;font:600 13px Arial,sans-serif;text-decoration:none;box-shadow:0 4px 16px #003f5b88">← Escolher modelo</a>
-</body>
+
+<style>
+  /* 1. Esconde o botão Claro/Escuro */
+  button:has(.theme-icon),
+  .theme-toggle,
+  #theme-toggle,
+  [data-theme-toggle] {
+    display: none !important;
+  }
+
+  /* 2. Centraliza o botão WhatsApp abaixo da linha do container */
+  .footer-contact {
+    position: relative !important;
+    display: block !important;
+    margin-bottom: 84px !important;
+  }
+
+  .footer-whatsapp {
+    position: absolute !important;
+    top: calc(100% + 22px) !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    width: max-content !important;
+  }
+</style>
+      
+    
+    </body>
 </html>
