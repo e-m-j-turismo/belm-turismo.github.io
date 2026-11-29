@@ -1368,3 +1368,17 @@ body {overscroll-behavior-y:auto;}
 html,body{background:radial-gradient(ellipse at 18% 16%,rgba(22,190,173,.27),transparent 48%),radial-gradient(ellipse at 80% 82%,rgba(22,118,215,.34),transparent 50%),linear-gradient(135deg,#062c51 0%,#075c70 50%,#07533d 100%)!important;background-attachment:fixed!important;}
 body::before{background:transparent!important;pointer-events:none!important;}
 header, .site-header, .topbar{background-color:rgba(4,54,75,.78)!important;}
+/* Correção do botão Conversar pelo WhatsApp */
+.footer-contact {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 24px !important;
+}
+
+.footer-whatsapp {
+    display: inline-flex !important;
+    align-items: center !important;
+    margin-top: 16px !important;
+}
